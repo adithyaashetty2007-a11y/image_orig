@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+*.egg-info/
+
+# Local runtime state & private signing keys (NEVER commit)
+backend/storage/
+
+# Large pretrained model weights (download via instructions in README.md)
+backend/weights/
+*.pth
+*.pth.tar
+*.pt
+*.onnx
+*.zip
+
+# Node / Frontend
+frontend/node_modules/
+frontend/dist/
+npm-debug.log*
+
+# Environment / OS
+.env
+.env.*
+.DS_Store
+Thumbs.db

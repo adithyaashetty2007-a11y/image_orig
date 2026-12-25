@@ -1,0 +1,16 @@
+fastapi>=0.115
+uvicorn>=0.30
+python-multipart>=0.0.9
+pillow>=10.0
+numpy>=1.26
+opencv-python-headless>=4.9
+cryptography>=42.0
+scikit-image>=0.22
+imagehash>=4.3
+scipy>=1.11
+PyWavelets>=1.5
+torch>=2.1
+torchvision>=0.16
+timm>=0.9
+yacs>=0.1.8
+tqdm>=4.66
